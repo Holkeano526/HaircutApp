@@ -1,0 +1,7 @@
+{
+  "name": "StyleMorph AI",
+  "description": "An advanced AI-powered image editing tool specializing in natural hairstyle transformations while preserving facial features and lighting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
